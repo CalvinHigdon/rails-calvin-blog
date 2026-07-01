@@ -1,26 +1,16 @@
-# README
+# Calvin's Epic Blog
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+The goal of this project is to learn Ruby on Rails for the purpose of developing a simple webpage to collect various endeavors, including article-type posts and perhaps poetry. Hopefully this project will become a place for me to keep writings of mine, helpful information like links, and to practice webpage design, management etc.
 
-Things you may want to cover:
+Eventual goals include creating GitHub Actions to reload the webpage on commit to Main.
 
-* Ruby version
+## TODO:
+- Nice landing page
+- About Me
+- Header and Footer
+- Sticky translucent header
+- Maybe I will include my Neovim config information here
+- Maybe if I am logged in, it can show some like, day-tracking things or something.
+- Once this project is notable and showable on its own, I will make it private probably.
 
-* System dependencies
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-- rails s
-- rails g 
-* ...
